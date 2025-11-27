@@ -1,0 +1,154 @@
+[
+  {
+    "ContainingType": "RentalManagement.Controllers.AssetManagerController",
+    "Method": "CreateAsset",
+    "RelativePath": "api/assetmanager/assets",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "RentalManagement.DTO.AssetCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AssetManagerController",
+    "Method": "GetAvailableAssets",
+    "RelativePath": "api/assetmanager/assets/available",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AssetManagerController",
+    "Method": "AssignAssets",
+    "RelativePath": "api/assetmanager/assign",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "RentalManagement.DTO.AssignRentalDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AssetManagerController",
+    "Method": "GetEmployees",
+    "RelativePath": "api/assetmanager/employees",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AssetManagerController",
+    "Method": "GetAllRentals",
+    "RelativePath": "api/assetmanager/rentals",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AssetManagerController",
+    "Method": "ReturnAsset",
+    "RelativePath": "api/assetmanager/return/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "RentalManagement.DTO.LoginRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AuthController",
+    "Method": "RegisterEmployee",
+    "RelativePath": "api/auth/register/employee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "RentalManagement.DTO.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.AuthController",
+    "Method": "RegisterManager",
+    "RelativePath": "api/auth/register/manager",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "RentalManagement.DTO.RegisterDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.EmployeeController",
+    "Method": "ConfirmRental",
+    "RelativePath": "api/employee/confirm/{id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "RentalManagement.Controllers.EmployeeController",
+    "Method": "GetMyRentals",
+    "RelativePath": "api/employee/rentals",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

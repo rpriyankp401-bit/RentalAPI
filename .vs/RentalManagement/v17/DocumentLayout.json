@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AssetNewProject\\RentalManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\repositories\\rentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\repositories\\rentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\repositories\\irentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\repositories\\irentalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\repositories\\iassetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\repositories\\iassetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\repositories\\assetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\repositories\\assetrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\model\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\model\\rental.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\model\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\model\\asset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\model\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\model\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\model\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\model\\applicationrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\dto\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\dto\\employeerentalviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\dto\\employeerentalviewdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\dto\\assignrentaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\dto\\assignrentaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\dto\\assetcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\dto\\assetcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\data\\mongoseeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\data\\mongoseeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\data\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\data\\mongodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\controllers\\assetmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\controllers\\assetmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|d:\\assetnewproject\\rentalmanagement\\rentalmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1057AAC-3E55-477B-869F-4ECA965203E1}|RentalManagement\\RentalManagement.csproj|solutionrelative:rentalmanagement\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IRentalRepository.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\IRentalRepository.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Repositories\\IRentalRepository.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\IRentalRepository.cs",
+              "RelativeToolTip": "RentalManagement\\Repositories\\IRentalRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:33:39.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Model\\ApplicationUser.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\ApplicationUser.cs",
+              "RelativeToolTip": "RentalManagement\\Model\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:33:39.992Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Asset.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\Asset.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Model\\Asset.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\Asset.cs",
+              "RelativeToolTip": "RentalManagement\\Model\\Asset.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:42:40.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Rental.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\Rental.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Model\\Rental.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\Rental.cs",
+              "RelativeToolTip": "RentalManagement\\Model\\Rental.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:42:39.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AssetRepository.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\AssetRepository.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Repositories\\AssetRepository.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\AssetRepository.cs",
+              "RelativeToolTip": "RentalManagement\\Repositories\\AssetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:08:06.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RentalRepository.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\RentalRepository.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Repositories\\RentalRepository.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\RentalRepository.cs",
+              "RelativeToolTip": "RentalManagement\\Repositories\\RentalRepository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA9wBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:46:32.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "RentalManagement\\appsettings.json",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\appsettings.json",
+              "RelativeToolTip": "RentalManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-26T13:39:56.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Program.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Program.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Program.cs",
+              "RelativeToolTip": "RentalManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:28:09.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationRole.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\ApplicationRole.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Model\\ApplicationRole.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Model\\ApplicationRole.cs",
+              "RelativeToolTip": "RentalManagement\\Model\\ApplicationRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:39:04.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\DTO\\RegisterDto.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\RegisterDto.cs",
+              "RelativeToolTip": "RentalManagement\\DTO\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:33:26.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IAssetRepository.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\IAssetRepository.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Repositories\\IAssetRepository.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Repositories\\IAssetRepository.cs",
+              "RelativeToolTip": "RentalManagement\\Repositories\\IAssetRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:07:48.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\DTO\\LoginRequestDto.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\LoginRequestDto.cs",
+              "RelativeToolTip": "RentalManagement\\DTO\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:33:24.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeRentalViewDto.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\EmployeeRentalViewDto.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\DTO\\EmployeeRentalViewDto.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\EmployeeRentalViewDto.cs",
+              "RelativeToolTip": "RentalManagement\\DTO\\EmployeeRentalViewDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T07:33:23.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MongoDbContext.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Data\\MongoDbContext.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Data\\MongoDbContext.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Data\\MongoDbContext.cs",
+              "RelativeToolTip": "RentalManagement\\Data\\MongoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:43:21.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "RentalManagement\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:35:15.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "RentalManagement\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:44:38.24Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AssignRentalDto.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\AssignRentalDto.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\DTO\\AssignRentalDto.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\AssignRentalDto.cs",
+              "RelativeToolTip": "RentalManagement\\DTO\\AssignRentalDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T05:05:41.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AssetCreate.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\AssetCreate.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\DTO\\AssetCreate.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\DTO\\AssetCreate.cs",
+              "RelativeToolTip": "RentalManagement\\DTO\\AssetCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:07:07.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MongoSeedData.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Data\\MongoSeedData.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Data\\MongoSeedData.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Data\\MongoSeedData.cs",
+              "RelativeToolTip": "RentalManagement\\Data\\MongoSeedData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:42:38.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AssetManagerController.cs",
+              "DocumentMoniker": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Controllers\\AssetManagerController.cs",
+              "RelativeDocumentMoniker": "RentalManagement\\Controllers\\AssetManagerController.cs",
+              "ToolTip": "D:\\AssetNewProject\\RentalManagement\\RentalManagement\\Controllers\\AssetManagerController.cs",
+              "RelativeToolTip": "RentalManagement\\Controllers\\AssetManagerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T13:44:55.824Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
